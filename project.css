@@ -1,0 +1,694 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;    
+}  
+.bordercontainer{
+    width: 100%;
+}
+.resturantcontainer{
+    width: 100%;
+    border: 2px solid black;
+    display: flex;
+     background-color: black;
+     position: fixed;
+     z-index: 1;    
+}
+.resturant{
+    width: 100%;
+    height: 100%px;
+    border: 2px solod black;
+    padding: 20px;
+    color: aliceblue;
+    background-color: black;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.home~div>a:link{
+    color: aliceblue;
+}
+.home{
+    display: flex;
+    padding: 10px;
+    width: 100%;
+     height: 100%;
+    justify-content: space-between;
+    color: rgb(9, 124, 226);
+    background-color: black;  
+}
+.resturant~.home{
+    padding: 30px;
+}
+#imgcontainer{
+    width: 100%;
+    
+}
+img{
+    width: 100%;
+}
+.text{
+    position: absolute;
+    top: 60%;
+    width: 100%;
+}
+.text>p{
+    font-size: 6rem;
+    color: aliceblue;
+     display: flex;
+     justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.text>strong{
+    font-size: 1.5rem;
+    display: flex;
+    color: aliceblue;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+#boot{
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+     justify-content: center;
+    text-align: center;
+    align-items: center;
+    
+
+}
+.aboutcontainer{
+    width: 85%;
+    height: 500px;
+    /* border: 2px solid black; */
+    margin-top: -18px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;  
+}
+.aboutcontainer>h1{
+    width:160px;
+    /* top: 20px; */
+    padding: 5px;
+    border: 2px solid black;
+}
+.text5{
+    padding: 50px;
+    /* height: 340px; */
+     /* font-family: 'Arial', sans-serif; */
+     font-family: "Libertinus Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.imgescontainer{
+    width: 100%;
+    height: 450px;
+
+}
+.imges{
+    width: 50%;
+     /* border: 2px solid black; */
+
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+.imges{
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+     display: inline-block;
+    
+}
+.aaa,.bbb,.ccc,.ddd{
+    width: 150px;
+    height: 150px;
+    padding: 2px;
+}
+.vegimge{
+
+    width: 100%;
+    height: 600px;
+    position: relative;
+    display: flex;
+    justify-content: center; 
+    text-align: center;
+    align-items: center; 
+    position: fixed; 
+    position:relative;
+    background-image: url('https://assets-global.website-files.com/5d2fb52b76aabef62647ed9a/6195c8e178a99295d45307cb_allgreen1000-550.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center; 
+}
+.firstimg{
+    width: 100%;
+    height: 500px;
+    display: none;
+}
+.zzz{
+    width: 100%;
+    font-size: 3rem;
+    position: absolute;
+    color: aliceblue;
+} 
+#food{
+    width: 100%;
+    /* height: 100%; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* margin: 50px; */
+}
+#navfood{
+    width: 40%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-around;
+    padding: 15px; 
+
+}
+.foodcon{
+    width: 100%;
+    /* display: flex; */
+    /* display: inline-block; */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+}
+.ppp{
+    display: inline-block;
+    /* gap: 100px;  */
+    padding: 50px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    position: relative;
+
+} 
+.ppp>div{
+    width: 200px;
+    display: inline-block;
+
+}
+.uuu,.uuu1,.uuu2,.uuu3{
+    position: absolute;
+    bottom: 0px;
+    background-color: red;
+    padding: 8px;
+    margin-bottom:21px;
+}
+.ppp1{
+    display: inline-block;
+    /* gap: 100px;  */
+    padding: 2px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    position: relative;
+
+} 
+.ppp1>div{
+    width: 200px;
+    display: inline-block;
+
+}
+.uuu9,.uuu8,.uuu7,.uuu6{
+    position: absolute;
+    bottom: 0px;
+    background-color: red;
+    padding: 8px;
+    /* margin-bottom:-1800px; */
+}
+.imagecontainer{
+    width: 100%;
+    height: 70%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    
+}
+.content1{
+    font-size: 3rem;
+    position: absolute;
+    color: white;
+
+}
+#beer{
+    width: 100%;
+    /* margin: 50px; */
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 60px;
+    /* padding-top: 50px; */
+
+}
+.kingfisher{
+    width: 35%
+}
+.kingfisher>img{
+    width:100% ;
+    /* height:10%; */
+}
+.kingfisher2{
+    width:35%;
+    /* border: 2px solid black; */
+    display: flex;/* display: flex; */
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    
+
+}
+.kf3{
+    border: 2px solid;
+    width: fit-content;
+    padding:15px;
+    bottom: 90px;
+    /* margin: 40px; */
+    font-size: 1.5rem;
+    /* justify-content: space-evenly; */
+    
+}
+.kf3~p{
+font-family: "Libertinus Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.kf3~img{
+    width: 15%;
+}
+.bread{
+
+    width: 100%;
+    height: 600px;
+    position: relative;
+    display: flex;
+    justify-content: center; 
+    text-align: center;
+    align-items: center; 
+    position: fixed; 
+    position:relative;
+    background-image: url('https://c4.wallpaperflare.com/wallpaper/316/114/361/breakfast-4k-for-desktop-wallpaper-preview.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center; 
+    margin-top: 60px;
+}
+.breadimg{
+    width: 100%;
+    height: 500px;
+    display: none;
+}
+.bread1{
+    width: 100%;
+    font-size: 3rem;
+    position: absolute;
+    color: black;
+} 
+#cheescon{
+     width: 100%;
+    /* margin: 50px; */
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 60px;
+    /* padding: 100px; */
+
+}
+.chees0{
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.chees1{
+    /* width: 50%; */
+    border: 2px solid;
+    width: fit-content;
+    padding:15px;
+    font-size: 1.5rem;  
+}
+
+.chees1~img{
+    width: 70px;
+}
+img~p{
+    margin: 15px;
+    font-family: "Libertinus Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+.cheesimg{
+    width: 35%;
+}
+.cheesimgcon{
+    width: 50%;
+    display: flex;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+.cheesimgcon{
+    width: 200px;
+}
+.cheesimg>.cheesimgcon{
+    margin: 10px;
+}
+.zzzcon{
+
+    width: 100%;
+    height: 600px;
+    position: relative;
+    display: flex;
+    justify-content: center; 
+    text-align: center;
+    align-items: center; 
+    position: fixed; 
+    position:relative;
+    background-image: url('https://d2rdhxfof4qmbb.cloudfront.net/wp-content/uploads/20180821150600/Indian-Breakfast-1024x682.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center; 
+    margin-top: 60px;
+}
+.zzzcon1{
+    width: 100%;
+    height: 500px;
+    display: none;
+}
+.zzzcon2{
+    width: 100%;
+    font-size: 3rem;
+    position: absolute;
+    color: white;
+}
+#cheescon223{
+     width: 100%;
+    /* margin: 50px; */
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 60px;
+
+}
+.chees0224{
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.chees1224{
+    /* width: 50%; */
+    border: 2px solid;
+    width: fit-content;
+    padding:15px;
+    font-size: 1.5rem;  
+}
+
+.chees1224~img{
+    width: 70px;
+}
+img~p{
+    margin: 15px;
+    font-family: "Libertinus Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+.cheesimg2225{
+    width: 35%;
+}
+.cheesimgcon2226{
+    width: 50%;
+    display: flex;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+.cheesimgcon2226{
+    width: 500px;
+}
+.cheesimg2225>.cheesimgcon2226{
+    margin: 10px;
+}
+a:visited{
+    color: white;
+} 
+
+#formmain{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.zzz1{
+    width: 400px;
+
+}
+.formcon{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    justify-content: center;
+    align-items: center
+}
+/* .formcon:hover{
+    color: chartreuse; */
+
+/* } */
+#form1{
+    width: 350px;
+    height: 40px;
+}
+#form2{
+    width: 350px;
+    height: 40px;
+}
+#form3{
+    width: 350px;
+    height: 40px;
+}
+#form4{
+    width: 350px;
+    height: 40px;
+}
+/* #form1,#form2,#form3,#form4:hover{
+    color: chartreuse;
+} */
+.zzz2{
+    width: 400px;
+}
+.formcon1{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    justify-content: center;
+    align-items: center
+}
+
+#form11{
+    width: 350px;
+    height: 40px;
+}
+#form22{
+    width: 350px;
+    height: 40px;
+}
+#form33{
+    width: 350px;
+    height: 40px;
+}
+#form44{
+    width: 350px;
+    height: 40px;
+}
+.formcon2{
+    width: 350px;
+    margin-top: 40px;
+}
+.hours{
+    justify-content: center;
+    text-align: center;
+}
+.time1,.time2,.time3,.time4,.time5{
+    text-decoration: underline;
+    margin-top: 10px;
+     justify-content: center;
+    text-align: center;
+}
+.zzz5{
+    width: 100%;
+}
+.zzz6{
+    width: 200px;
+    color: black;
+    background-color: aquamarine;
+    padding: 15px;
+    text-align: center;
+    margin-left: 205px;
+}
+.zzz6:hover{
+    background-color: chartreuse;
+}
+.bbb123{
+    width: 100%;
+    display: flex;
+      justify-content: center;
+    align-items: center;
+    height: 200px;
+    background-color: black;
+    margin-top: 40px;
+}
+.bbb24{
+    width: 500px;
+    flex-direction: column;
+  
+}
+
+.bbb25{
+    font-size: 2rem;
+    display: flex;
+    color: chartreuse;
+    justify-content: center;
+    align-items: center;
+}
+.bbb26{
+    width: 500px;
+    display: flex;
+    gap: 15px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+.bi{
+    font-size: 2.3rem;
+}
+.ccc12{
+    width: 500px; 
+}
+.ccc13{
+    font-size: 2rem;
+    display: flex;
+    color: chartreuse;
+     justify-content: center;
+    align-items: center;
+}
+.ccc14{
+    color: white;
+    font-size: 1.3rem;
+    display: flex;
+     justify-content: center;
+    align-items: center;
+}
+.bi:hover{
+    color: chartreuse;
+}
+.ccc14:hover{
+    color: chartreuse;
+}
+#formmain10{
+    width: 100%;
+    /* margin-top: 40px; */
+}
+.zzz110{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+     margin-top: 40px;
+    
+}
+.cormconf10{
+    /* width: 400px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 17px;
+}
+#form1101{
+    width: 450px;
+    height: 45px;
+}
+#form210{
+    width: 450px;
+    height: 45px;
+}
+#form310{
+    width: 450px;
+    height: 45px;
+}
+.vvv{
+    width: 600px;
+    
+}
+.vvvv34{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#vvv1{
+    width: 450px;
+    height: 200px;
+}
+.zzz567{
+    width: 100%;
+}
+.zzz67{
+    width: 200px;
+    color: black;
+    background-color: aquamarine;
+    padding: 15px;
+    text-align: center;
+    margin-left: 255px;
+}
+.zzz67:hover{
+    background-color: chartreuse;
+}
+.final{
+    width: 100%;
+    display: flex;
+    background-color: black;
+    height: 60px;
+    justify-content: center;
+    align-items: center;
+    gap: 230px;
+    margin-top: 50px;
+
+}
+.final2{
+    font-size: 1rem;
+    display: inline-block;
+    color: dimgrey;
+}
+.final3{
+    font-size: 1rem;
+     color: dimgrey;
+      display: inline-block;
+}
+.final4{
+    font-size: 1rem;
+     color: dimgrey;
+      display: inline-block;
+}
+.final p{
+    display: inline-block;
+    color: white;
+}
